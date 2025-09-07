@@ -1,0 +1,13 @@
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\bin\Debug\QuanLyThuVien2.exe.config
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\bin\Debug\QuanLyThuVien2.exe
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\bin\Debug\QuanLyThuVien2.pdb
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\bin\Debug\QuanLyThuVien2.xml
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.vbprojResolveAssemblyReference.cache
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.LoginForm.resources
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.MainForm.resources
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.RegisterForm.resources
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.Resources.resources
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.vbproj.GenerateResource.Cache
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.exe
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.xml
+C:\Users\admin-pc\Desktop\NHATMINH2\QuanLyThuVien2\QuanLyThuVien2\obj\Debug\QuanLyThuVien2.pdb
